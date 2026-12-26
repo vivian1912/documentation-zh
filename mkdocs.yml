@@ -131,7 +131,7 @@ nav:
   - 版本发布:
       - 概览: releases/index.md
       - 升级节点: releases/upgrade-instruction.md
-      - 验证发布包完整性: releases/signature_verification.md
+      - 验证发布包签名: releases/signature_verification.md
       - 版本历史: releases/versions/index.md
   - 附录:
       - 术语表: glossary.md

@@ -1,4 +1,4 @@
-# 验证 java-tron 发布包签名 { #java-tron }
+# 验证 java-tron 发布包签名
 
 在首次运行或升级 java-tron 之前，请验证所下载文件的数字签名，以确认文件由 java-tron 官方发布，且在签名后未被修改。
 { #overview }
@@ -38,14 +38,14 @@ java-tron 的签名方式因版本而异。GreatVoyage-v4.7.0.1 及后续版本�
 
 ### 2. 安装 GPG 并导入公钥 { #import-key }
 
-#### 安装 GPG
+#### 安装 GPG { #install-gpg }
 
 建议使用仍受官方维护的 GnuPG 版本。如果尚未安装 GPG，请根据操作系统选择安装命令：
 
 - **macOS（Homebrew）**：`brew install gnupg`
 - **Debian 或 Ubuntu**：`sudo apt install gnupg`
 
-#### 导入所需的公钥
+#### 导入所需的公钥 { #import-public-keys }
 
 根据[第 1 步的对照表](#keys-by-version)，导入与签名文件对应的公钥。已导入的公钥无需重复导入。如果本地公钥长期未更新，建议在验签前刷新公钥信息，以获取密钥吊销、有效期变更等信息。
 
@@ -65,7 +65,7 @@ gpg --keyserver hkps://keyserver.ubuntu.com --recv-keys 07B23298AEA4E006BD9A42DE
 
 如果公钥服务器返回 `No data`，请重试对应的导入命令。
 
-#### 核对公钥指纹
+#### 核对公钥指纹 { #check-key-fingerprints }
 
 在 GPG 的密钥列表中，主密钥和子密钥各有独立的指纹：
 
@@ -242,6 +242,7 @@ gpg --fingerprint A00C68FF75A2E766F17F4E895537B0497A791BAA
 验证其他版本或文件时，必须使用本地计算的 SHA-256 哈希值和对应的官方签名替换示例参数。直接运行未经修改的示例，只能验证示例中的哈希值与签名是否匹配。
 
 确认第 1 步中的哈希值一致后，在已安装 Node.js 和 npm 的环境中执行以下命令。如果当前项目已安装 TronWeb，可跳过安装步骤。
+{ #install-tronweb }
 
 ```bash
 npm install tronweb

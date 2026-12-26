@@ -72,7 +72,7 @@
 
 - [版本发布与升级](https://tronprotocol.github.io/documentation-zh/releases/)：节点升级流程、发布包签名验证和版本历史。
 - [版本历史](https://tronprotocol.github.io/documentation-zh/releases/versions/)：按从新到旧顺序列出的 java-tron 公开版本，包括发布日期、包含的 TIP、发布说明和已提供的技术解读页面。
-- [版本完整性验证](https://tronprotocol.github.io/documentation-zh/releases/signature_verification/)：使用 GPG 和 TRON 地址验证 java-tron 发布包的方法，以及历史签名信息。
+- [发布包签名验证](https://tronprotocol.github.io/documentation-zh/releases/signature_verification/)：GreatVoyage-v4.7.0.1 及后续版本的 GPG 验签方法，以及更早版本的 TRON 账户验签方法。
 
 ## 其它
 
